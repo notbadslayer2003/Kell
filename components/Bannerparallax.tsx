@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { ArrowRight } from 'lucide-react';
+import Link from "next/link";
 
 const BannerParallax = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -66,7 +67,7 @@ const BannerParallax = () => {
                 <div className={`transition-all duration-1000 delay-600 ${
                     isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
                 }`}>
-                    <button className="group relative inline-flex items-center gap-3 px-10 py-4 border-2 border-white rounded-full text-white hover:bg-white hover:text-black transition-all duration-500 overflow-hidden">
+                    <Link href="/products" className="group relative inline-flex items-center gap-3 px-10 py-4 border-2 border-white rounded-full text-white hover:bg-white hover:text-black transition-all duration-500 overflow-hidden">
                         <span className="absolute inset-0 bg-white transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
                         <span className="relative z-10 text-sm tracking-widest uppercase font-light">
                             Découvrir nos produits
@@ -75,7 +76,7 @@ const BannerParallax = () => {
                             size={20}
                             className="relative z-10 group-hover:translate-x-1 transition-transform duration-300"
                         />
-                    </button>
+                    </Link>
                 </div>
 
                 {/* Ligne décorative inférieure */}

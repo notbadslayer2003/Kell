@@ -8,9 +8,9 @@ const Navbar = () => {
     const [scrolled, setScrolled] = useState(false);
 
     const menuItems = [
-        { name: 'Accueil', href: '#home' },
-        { name: 'Collections', href: '#collection' },
-        { name: 'Notre Histoire', href: '#about' },
+        { name: 'Accueil', href: '/' },
+        { name: 'Collections', href: '/products' },
+        { name: 'Nos avis', href: '/#happy-reviews' },
         { name: 'Contact', href: '/contact' }
     ];
 

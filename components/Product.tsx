@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { Heart, Plus, ArrowRight } from 'lucide-react';
+import Link from "next/link";
 
 interface Product {
     id: number;
@@ -90,7 +91,7 @@ const Product = () => {
         : products.filter(product => product.category === activeFilter);
 
     return (
-        <section className="py-16 md:py-24 lg:py-32 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
+        <section id="collection" className="py-16 md:py-24 lg:py-32 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
             {/* Éléments décoratifs subtils (rappel du Header) */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-30">
                 <div className="absolute top-40 right-20 w-96 h-96 bg-purple-100 rounded-full blur-3xl" />
@@ -102,9 +103,9 @@ const Product = () => {
                 {/* Titre avec animation d'entrée (style Header) */}
                 <div className={`text-center mb-12 md:mb-16 transform transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
                     <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight text-gray-900 mb-4">
-                        Our Top Notch
+                        Découvrez notre
                         <br />
-                        <span className="italic">Jewelry Product</span>
+                        <span className="italic">nouvelle collection</span>
                     </h2>
                 </div>
 
@@ -187,7 +188,7 @@ const Product = () => {
                                     {/* Bouton Add to cart */}
                                     <button className="group/btn w-full flex items-center justify-between px-6 py-3 bg-black text-white hover:bg-gray-900 transition-all duration-300 overflow-hidden relative">
                     <span className="relative z-10 text-sm tracking-widest font-medium">
-                      Add to cart
+                      Ajouter au panier
                     </span>
                                         <Plus
                                             size={20}
@@ -204,16 +205,16 @@ const Product = () => {
 
                 {/* Bouton View All Product (style Header) */}
                 <div className={`text-center transform transition-all duration-1000 delay-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-                    <button className="group inline-flex items-center gap-3 px-8 py-4 border-2 border-black rounded-full hover:bg-black hover:text-white transition-all duration-300 overflow-hidden relative">
+                    <Link href="/products" className="group inline-flex items-center gap-3 px-8 py-4 border-2 border-black rounded-full hover:bg-black hover:text-white transition-all duration-300 overflow-hidden relative">
                         <span className="absolute inset-0 bg-black transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
                         <span className="relative z-10 text-sm tracking-widest font-medium">
-              View All Product
+              Voir tous nos produits
             </span>
                         <ArrowRight
                             size={20}
                             className="relative z-10 group-hover:translate-x-1 transition-transform duration-300"
                         />
-                    </button>
+                    </Link>
                 </div>
             </div>
         </section>

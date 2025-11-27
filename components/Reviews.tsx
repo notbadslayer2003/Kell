@@ -57,7 +57,7 @@ const HappyReviews = () => {
                         isVisible ? 'translate-x-0 opacity-100' : '-translate-x-10 opacity-0'
                     }`}>
                         <h2 className="text-5xl md:text-6xl lg:text-7xl font-serif font-light text-gray-900 leading-tight">
-                            All The Happy<br />Reviews
+                            Découvrez tous<br />nos avis
                         </h2>
                     </div>
 
@@ -66,8 +66,7 @@ const HappyReviews = () => {
                         isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'
                     }`}>
                         <p className="text-sm md:text-base text-gray-600 leading-relaxed font-light">
-                            Our jewelry collection combines timeless luxury with contemporary style, perfect for those who appreciate both tradition and trend.
-                        </p>
+                            Notre collection de bijoux allie un luxe intemporel à un style contemporain, idéale pour celles et ceux qui apprécient à la fois la tradition et la tendance.                        </p>
                     </div>
                 </div>
 

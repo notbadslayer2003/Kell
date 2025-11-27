@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import Navbar from './Navbar';
+import Link from "next/link";
 
 const Header = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -60,7 +61,7 @@ const Header = () => {
                         <div className={`transform transition-all duration-1000 delay-200 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
                             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-white/5 backdrop-blur-sm text-sm tracking-wider">
                                 <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
-                                New Collection 2024
+                                Nouvelle collection 2025
                             </span>
                         </div>
 
@@ -83,20 +84,23 @@ const Header = () => {
 
                         {/* Boutons */}
                         <div className={`flex flex-wrap gap-4 transform transition-all duration-1000 delay-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-                            <button className="group relative px-8 py-4 border-2 border-white rounded-full hover:bg-white hover:text-black transition-all duration-300 w-fit overflow-hidden cursor-pointer">
+                            <Link
+                                href="/products"
+                                className="group relative px-8 py-4 border-2 border-white rounded-full hover:bg-white hover:text-black transition-all duration-300 w-fit overflow-hidden cursor-pointer inline-flex items-center"
+                            >
                                 <span className="absolute inset-0 bg-white transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
                                 <span className="relative z-10 flex items-center gap-3">
-                                    <span className="text-sm tracking-widest font-medium">Shop Now</span>
-                                    <ArrowRight
-                                        size={20}
-                                        className="group-hover:translate-x-1 transition-transform duration-300"
-                                    />
-                                </span>
-                            </button>
+        <span className="text-sm tracking-widest font-medium">Voir nos produits</span>
+        <ArrowRight
+            size={20}
+            className="group-hover:translate-x-1 transition-transform duration-300 shrink-0"
+        />
+    </span>
+                            </Link>
 
-                            <button className="group px-8 py-4 rounded-full bg-white/10 backdrop-blur-sm hover:bg-white/20 transition-all duration-300 w-fit border border-white/20 cursor-pointer">
-                                <span className="text-sm tracking-widest font-medium">View Collection</span>
-                            </button>
+                            <Link href="#collection" className="group px-8 py-4 rounded-full bg-white/10 backdrop-blur-sm hover:bg-white/20 transition-all duration-300 w-fit border border-white/20 cursor-pointer">
+                                <span className="text-sm tracking-widest font-medium">Voir la nouvelle collection</span>
+                            </Link>
                         </div>
                     </div>
                 </div>

@@ -25,10 +25,10 @@ const Footer = () => {
     }, []);
 
     const menuItems = [
-        { name: 'Accueil', href: '#home' },
-        { name: 'Collections', href: '#collection' },
-        { name: 'Notre Histoire', href: '#about' },
-        { name: 'Contact', href: '#contact' }
+        { name: 'Accueil', href: '/' },
+        { name: 'Collections', href: '/products' },
+        { name: 'Nos avis', href: '/#happy-reviews' },
+        { name: 'Contact', href: '/contact' }
     ];
 
     const socialLinks = [
